@@ -1,0 +1,3 @@
+v1	named	intermediary
+FIELD	com/kimchifridge/kimchifridgemod/mixin/LivingEntityMixin	I	lastHurtByPlayerMemoryTime	field_6238
+METHOD	com/kimchifridge/kimchifridgemod/mixin/LivingEntityMixin	()Z	isAlwaysExperienceDropper	method_6071

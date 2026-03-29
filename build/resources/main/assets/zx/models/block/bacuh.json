@@ -1,0 +1,9 @@
+{
+  "parent": "zx:custom/bacuh",
+  "textures": {
+    "all": "zx:block/texture12",
+    "particle": "zx:block/texture12",
+    "0": "zx:block/texture12"
+  },
+  "render_type": "solid"
+}

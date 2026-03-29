@@ -1,0 +1,6 @@
+/give @a zx:kimchi
+/tick rate 10000
+/tick rate 20
+/locate biome minecraft:plains
+/teleport 405 108 -4707
+/give @a zx:kimchi_fridgeitem

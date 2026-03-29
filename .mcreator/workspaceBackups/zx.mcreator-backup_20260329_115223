@@ -1,0 +1,387 @@
+{
+  "mod_elements": [
+    {
+      "name": "Kimchipeulreieogaaitemsayongeulggeutnaem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchipeulreieogaaitemsayongeulggeutnaem",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/KimchipeulreieogaaitemsayongeulggeutnaemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Kimchi",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/zx/items/kimchi.json",
+          "src/main/java/net/mcreator/zx/item/KimchiItem.java",
+          "src/main/resources/assets/zx/models/item/kimchi.json"
+        ]
+      }
+    },
+    {
+      "name": "SinKimChipeulreieogaaitemsayongeulggeutnaem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sin_kim_chipeulreieogaaitemsayongeulggeutnaem",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/SinKimChipeulreieogaaitemsayongeulggeutnaemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SinKimChi",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sin_kim_chi",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/zx/models/item/sin_kim_chi_gui.json",
+          "src/main/resources/assets/zx/items/sin_kim_chi.json",
+          "src/main/java/net/mcreator/zx/item/SinKimChiItem.java",
+          "src/main/resources/assets/zx/models/item/sin_kim_chi.json"
+        ]
+      }
+    },
+    {
+      "name": "KimchiFridge",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi_fridge",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/zx/items/kimchi_fridge_spawn_egg.json",
+          "src/main/java/net/mcreator/zx/entity/KimchiFridgeEntity.java",
+          "src/main/java/net/mcreator/zx/client/renderer/KimchiFridgeRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "KimchiFridgejaesaengjogeon",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi_fridgejaesaengjogeon",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/KimchiFridgejaesaengjogeonProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "KimchiFridgejaesaengjogeon2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi_fridgejaesaengjogeon_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/KimchiFridgejaesaengjogeon2Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "KimchiFridgeRightclickedOnEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi_fridge_rightclicked_on_entity",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/KimchiFridgeRightclickedOnEntityProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "KimchiFridgeOnInitialEntitySpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kimchi_fridge_on_initial_entity_spawn",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/KimchiFridgeOnInitialEntitySpawnProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "A",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "a",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/AProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "KimCkhiFridgeGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "kim_ckhi_fridge_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/zx/network/KimCkhiFridgeGUISlotMessage.java",
+          "src/main/java/net/mcreator/zx/world/inventory/KimCkhiFridgeGUIMenu.java",
+          "src/main/java/net/mcreator/zx/client/gui/KimCkhiFridgeGUIScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "Slot1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/Slot1Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Slot2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/Slot2Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Slot3",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_3",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/Slot3Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Slot4",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_4",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/Slot4Procedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Slot5",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slot_5",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/zx/procedures/Slot5Procedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "faecding",
+      "type": "number",
+      "scope": "world",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:enchantable/durability": [
+      "~CUSTOM:SinKimChi",
+      "~CUSTOM:Kimchi"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.zx.kimchi": "Kimchi",
+      "item.zx.sin_kim_chi": "Sin Kim Chi",
+      "entity.zx.kimchi_fridge": "Kimchi Fridge"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/zx/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/zx/init/ZxModScreens.java",
+      "src/main/java/net/mcreator/zx/init/ZxModMenus.java",
+      "src/main/java/net/mcreator/zx/init/ZxModProcedures.java",
+      "src/main/java/net/mcreator/zx/mixin/RepairItemRecipeMixin.java",
+      "src/main/java/net/mcreator/zx/mixin/ServerPlayerMixin.java",
+      "src/main/java/net/mcreator/zx/init/ZxModItems.java",
+      "src/main/java/net/mcreator/zx/init/ZxModEntityRenderers.java",
+      "src/main/java/net/mcreator/zx/init/ZxModEntities.java",
+      "src/main/java/net/mcreator/zx/mixin/BoneMealItemMixin.java",
+      "src/main/java/net/mcreator/zx/event/BlockEvents.java",
+      "src/main/resources/zx.mixins.json",
+      "src/main/java/net/mcreator/zx/event/MiscEvents.java",
+      "src/main/java/net/mcreator/zx/mixin/ItemStackMixin.java",
+      "src/main/java/net/mcreator/zx/mixin/CommandsMixin.java",
+      "src/main/java/net/mcreator/zx/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/mcreator/zx/event/PlayerEvents.java",
+      "src/main/resources/fabric.mod.json",
+      "src/main/resources/META-INF/zx.classtweaker",
+      "src/main/java/net/mcreator/zx/ZxModClient.java",
+      "src/main/java/net/mcreator/zx/network/ZxModVariables.java",
+      "src/main/java/net/mcreator/zx/init/ZxModModels.java",
+      "src/main/java/net/mcreator/zx/mixin/LivingEntityMixin.java",
+      "src/main/java/net/mcreator/zx/mixin/BlockItemMixin.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/zx/ZxMod.java",
+      "src/main/java/net/mcreator/zx/mixin/PlayerMixin.java",
+      "src/main/java/net/mcreator/zx/event/LivingEntityEvents.java",
+      "src/main/java/net/mcreator/zx/event/ItemEvents.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "zx",
+    "modName": "zx",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "fabric-1.21.8",
+    "modElementsPackage": "net.mcreator.zx"
+  },
+  "mcreatorVersion": 202600110319
+}
